@@ -4,7 +4,7 @@
 
 **原测试段的 MSE 较原版下降 3.80%**。固定融合也降低了误差。滚动版利用后续逐步获得的观测，适合可定期更新的预测场景。
 
-[演示文稿](ppt/CV-B1_iTransformer.pptx)　[原版与首轮](docs/baseline.md)　[逐次记录](benchmarks/v2/runs.csv)　[结果汇总](benchmarks/v2/summary.csv)　[依赖来源](sources.md)
+[演示文稿](ppt/itransformer-forecasting.pptx)　[原版与首轮](docs/baseline.md)　[逐次记录](benchmarks/v2/runs.csv)　[结果汇总](benchmarks/v2/summary.csv)　[依赖来源](sources.md)
 
 ## 方法
 
